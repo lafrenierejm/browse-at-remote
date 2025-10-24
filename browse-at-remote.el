@@ -609,6 +609,9 @@ Currently the same as for github."
     (let ((line (when browse-at-remote-add-line-number-if-no-region-selected (point))))
       (browse-at-remote--file-url (buffer-file-name) line)))
 
+   (default-directory
+     (browse-at-remote--file-url default-directory))
+
    (t (error "Sorry, I'm not sure what to do with this."))))
 
 ;;;###autoload
